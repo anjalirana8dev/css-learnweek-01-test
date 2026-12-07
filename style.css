@@ -170,3 +170,65 @@ a:focus {
   text-decoration: underline;
 }
 
+
+/* ---------- Phone first: override the desktop rules above ---------- */
+@media (max-width: 39.99rem) {           /* below 640px */
+  .top-links      { display: none; }
+  .mobile-menu-btn { display: block; }
+
+  .main-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .banner-btns { justify-content: center; }
+
+  .banner-img{
+    flex: none;
+    width: 100%;
+  }
+
+  .img-box{
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+  }
+
+  .four-boxes {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-bar {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+}
+
+/* ---------- Tablet: 640px to 1023px ---------- */
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .four-boxes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .main-banner {
+    flex-direction: column;
+  }
+
+  .banner-img{
+    flex: none;
+    width: 100%;
+  }
+  
+  .img-box{
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+  }
+}
+
+button:hover,
+button:focus-visible {
+  background: #18181b;
+  color: white;
+  outline: 2px solid #d63384;
+  outline-offset: 2px;
+}
